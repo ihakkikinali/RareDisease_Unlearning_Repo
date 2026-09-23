@@ -1,0 +1,6 @@
+# Recorded environment of the 12 control training runs (Kaggle, Tesla T4),
+# taken from revision3/verified_results/run_metadata.json. Only the versions
+# recorded there are listed; other packages used the Kaggle image defaults.
+torch==2.10.0  # +cu128
+numpy==2.0.2
+scikit-learn==1.6.1

@@ -1,0 +1,59 @@
+{
+  "source_filename": "cxrlt_subset_manifest.csv",
+  "original_rows": 28643,
+  "omitted_columns": [
+    "ViewPosition",
+    "ViewCodeSequence_CodeMeaning",
+    "path",
+    "physionet_url",
+    "local_image"
+  ],
+  "historical_log_sha256": "8f70a33ca17f6b02ab7bb5b31b2a9ea3ba32e5519c750de94236cb41befd700d",
+  "analysis_exclusion_source": "historical_run_excerpt.txt",
+  "source_manifest_preserves_row_order": true,
+  "source_sha256_before_label_removal": "7d0dcdd219b84ad85874695903ec0a0326fcf462003ce1e2d94fb26923e63558",
+  "released_columns": [
+    "dicom_id",
+    "subject_id",
+    "study_id"
+  ],
+  "released_analysis_manifest_columns": [
+    "dicom_id",
+    "subject_id",
+    "study_id",
+    "partition",
+    "deletion_role"
+  ],
+  "removed_for_release": [
+    "Atelectasis",
+    "Calcification of the Aorta",
+    "Cardiomegaly",
+    "Consolidation",
+    "Edema",
+    "Emphysema",
+    "Enlarged Cardiomediastinum",
+    "Fibrosis",
+    "Fracture",
+    "Hernia",
+    "Infiltration",
+    "Lung Lesion",
+    "Lung Opacity",
+    "Mass",
+    "No Finding",
+    "Nodule",
+    "Pleural Effusion",
+    "Pleural Other",
+    "Pleural Thickening",
+    "Pneumomediastinum",
+    "Pneumonia",
+    "Pneumoperitoneum",
+    "Pneumothorax",
+    "Subcutaneous Emphysema",
+    "Support Devices",
+    "Tortuous Aorta",
+    "mimic_rel_path"
+  ],
+  "removal_reason": "Finding labels and source image paths are credentialed PhysioNet data and are not redistributed; rebuild them locally with revision3/rebuild_cxrlt_manifests.py --labels.",
+  "released_subset_manifest_sha256": "53f39be455475062878785433ee9d49350b9b8047b2e8c95220af0934b17272e",
+  "released_analysis_manifest_sha256": "3c2c1dabbbbc68a877d611da7e73e3460adf8171d8a3473e2cd9fff26fc6218f"
+}

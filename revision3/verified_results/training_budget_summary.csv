@@ -1,0 +1,4 @@
+seed,epochs_run,selected_epoch,selected_validation_macro_f1,budget_epochs,patience_epochs,termination,selected_checkpoint_at_budget
+7,20,13,0.7298096750370131,30,7,early_stopping,False
+42,13,6,0.690438385290469,30,7,early_stopping,False
+123,30,30,0.736267318970765,30,7,epoch_budget,True

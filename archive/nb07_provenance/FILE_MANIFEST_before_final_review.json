@@ -1,0 +1,447 @@
+{
+  "created_utc": "2026-08-28T08:00:00Z",
+  "purpose": "Updated curated reproducibility repository with extended notebooks and structured outputs",
+  "file_count": 111,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 205
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1080
+    },
+    {
+      "path": "MODEL_AND_DATA_SAFETY_CARD.md",
+      "bytes": 1678
+    },
+    {
+      "path": "README.md",
+      "bytes": 2735
+    },
+    {
+      "path": "RESULTS_MAP.md",
+      "bytes": 2369
+    },
+    {
+      "path": "RUN_ORDER.md",
+      "bytes": 1143
+    },
+    {
+      "path": "environment.yml",
+      "bytes": 366
+    },
+    {
+      "path": "notebooks/NB01_data_eda.ipynb",
+      "bytes": 27867
+    },
+    {
+      "path": "notebooks/NB02_baseline_training.ipynb",
+      "bytes": 36181
+    },
+    {
+      "path": "notebooks/NB03_unlearning_experiments_multiseed.ipynb",
+      "bytes": 40820
+    },
+    {
+      "path": "notebooks/NB04_rdsi_analysis.ipynb",
+      "bytes": 30783
+    },
+    {
+      "path": "notebooks/NB05_mia_embedding_shift_rare_prototype_anchor.ipynb",
+      "bytes": 82747
+    },
+    {
+      "path": "notebooks/NB06_chestxray14_validation.ipynb",
+      "bytes": 25607
+    },
+    {
+      "path": "notebooks/NB07_cxrlt_external_validation.ipynb",
+      "bytes": 24539
+    },
+    {
+      "path": "notebooks/NB08_final_aggregation.ipynb",
+      "bytes": 21045
+    },
+    {
+      "path": "notebooks/NB09_retain_only_retraining_oracle.ipynb",
+      "bytes": 36140
+    },
+    {
+      "path": "notebooks/NB10_forget_scenario_supplement.ipynb",
+      "bytes": 29770
+    },
+    {
+      "path": "notebooks/NB11_anchor_ablation.ipynb",
+      "bytes": 35842
+    },
+    {
+      "path": "notebooks/NB12_mia_attack_sensitivity.ipynb",
+      "bytes": 33285
+    },
+    {
+      "path": "notebooks/NB13_rarece_control_and_component_analysis.ipynb",
+      "bytes": 2587
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 105
+    },
+    {
+      "path": "requirements_locked.txt",
+      "bytes": 185
+    },
+    {
+      "path": "results/chestx14_config.json",
+      "bytes": 1354
+    },
+    {
+      "path": "results/chestx14_metric_summary_mean_sd.csv",
+      "bytes": 2786
+    },
+    {
+      "path": "results/chestx14_multiseed_metrics.csv",
+      "bytes": 33168
+    },
+    {
+      "path": "results/chestx14_rdsi.csv",
+      "bytes": 8333
+    },
+    {
+      "path": "results/chestx14_rdsi_summary.csv",
+      "bytes": 1087
+    },
+    {
+      "path": "results/chestx14_seed_123_metrics.csv",
+      "bytes": 11719
+    },
+    {
+      "path": "results/chestx14_seed_42_metrics.csv",
+      "bytes": 11689
+    },
+    {
+      "path": "results/chestx14_seed_7_metrics.csv",
+      "bytes": 11834
+    },
+    {
+      "path": "results/cxrlt_config.json",
+      "bytes": 1221
+    },
+    {
+      "path": "results/cxrlt_multiseed_metrics.csv",
+      "bytes": 59936
+    },
+    {
+      "path": "results/cxrlt_rdsi.csv",
+      "bytes": 8539
+    },
+    {
+      "path": "results/cxrlt_rdsi_summary.csv",
+      "bytes": 1108
+    },
+    {
+      "path": "results/figure_nb03_unlearning_test_macro_f1.png",
+      "bytes": 141988
+    },
+    {
+      "path": "results/figure_nb04_rdsi_test_f1.png",
+      "bytes": 146886
+    },
+    {
+      "path": "results/figure_nb05_mitigation_mia_reduction.png",
+      "bytes": 159464
+    },
+    {
+      "path": "results/figure_nb05_mitigation_rdsi_f1.png",
+      "bytes": 152595
+    },
+    {
+      "path": "results/final_manifest.json",
+      "bytes": 2671
+    },
+    {
+      "path": "results/mia_unlearning_mean_sd.csv",
+      "bytes": 1667
+    },
+    {
+      "path": "results/mia_unlearning_summary.csv",
+      "bytes": 3028
+    },
+    {
+      "path": "results/mitigation_config_summary.csv",
+      "bytes": 11301
+    },
+    {
+      "path": "results/mitigation_config_summary_with_flags.csv",
+      "bytes": 29721
+    },
+    {
+      "path": "results/mitigation_lambda_mean_sd.csv",
+      "bytes": 6079
+    },
+    {
+      "path": "results/mitigation_lambda_summary.csv",
+      "bytes": 29473
+    },
+    {
+      "path": "results/mitigation_mia_mean_sd.csv",
+      "bytes": 1070
+    },
+    {
+      "path": "results/mitigation_mia_summary.csv",
+      "bytes": 2407
+    },
+    {
+      "path": "results/multiseed_unlearning_long_metrics.csv",
+      "bytes": 44732
+    },
+    {
+      "path": "results/multiseed_unlearning_summary.csv",
+      "bytes": 15303
+    },
+    {
+      "path": "results/nb04_rdsi_rare_macro_by_seed.csv",
+      "bytes": 19581
+    },
+    {
+      "path": "results/nb04_rdsi_rare_macro_summary.csv",
+      "bytes": 21554
+    },
+    {
+      "path": "results/p1-nb05-output_1___mitigation_config_summary.csv",
+      "bytes": 11445
+    },
+    {
+      "path": "results/p1-nb05-output_1___mitigation_lambda_summary.csv",
+      "bytes": 11445
+    },
+    {
+      "path": "results/rdsi_per_seed_class.csv",
+      "bytes": 247983
+    },
+    {
+      "path": "results/rdsi_pkl_instance_bootstrap_by_class.csv",
+      "bytes": 37508
+    },
+    {
+      "path": "results/rdsi_pkl_instance_bootstrap_rare_macro.csv",
+      "bytes": 8991
+    },
+    {
+      "path": "results/rdsi_rare_macro_by_seed.csv",
+      "bytes": 19581
+    },
+    {
+      "path": "results/rdsi_rare_macro_summary.csv",
+      "bytes": 21554
+    },
+    {
+      "path": "results/rdsi_summary_by_class.csv",
+      "bytes": 156103
+    },
+    {
+      "path": "results/rdsi_test_rare_macro_ranked.csv",
+      "bytes": 5682
+    },
+    {
+      "path": "results/analysis/distance_to_retain_retrain_oracle_by_seed.csv",
+      "bytes": 4429
+    },
+    {
+      "path": "results/analysis/distance_to_retain_retrain_oracle_summary.csv",
+      "bytes": 2782
+    },
+    {
+      "path": "results/analysis/forget_set_diagnostics_by_seed.csv",
+      "bytes": 1050
+    },
+    {
+      "path": "results/analysis/forget_set_diagnostics_summary.csv",
+      "bytes": 1103
+    },
+    {
+      "path": "results/analysis/mitigation_to_oracle_by_seed.csv",
+      "bytes": 1204
+    },
+    {
+      "path": "results/analysis/mitigation_to_oracle_summary.csv",
+      "bytes": 1166
+    },
+    {
+      "path": "results/analysis/retain_retrain_oracle_per_class_all_seeds.csv",
+      "bytes": 6093
+    },
+    {
+      "path": "results/analysis/retain_retrain_oracle_split_metrics_all_seeds.csv",
+      "bytes": 1061
+    },
+    {
+      "path": "results/analysis/analysis_run_metadata.json",
+      "bytes": 135
+    },
+    {
+      "path": "results/analysis/utility_band_screen_three_seed.csv",
+      "bytes": 1218
+    },
+    {
+      "path": "results/table_copied_nb05_mia_unlearning_mean_sd.csv",
+      "bytes": 1667
+    },
+    {
+      "path": "results/table_copied_nb05_mia_unlearning_summary.csv",
+      "bytes": 3028
+    },
+    {
+      "path": "results/table_copied_nb05_mitigation_mia_mean_sd.csv",
+      "bytes": 1069
+    },
+    {
+      "path": "results/table_copied_nb05_mitigation_mia_summary.csv",
+      "bytes": 2401
+    },
+    {
+      "path": "results/table_external_validation_status.csv",
+      "bytes": 177
+    },
+    {
+      "path": "results/table_mia_attack_sensitivity_diagnostics.csv",
+      "bytes": 1037
+    },
+    {
+      "path": "results/table_mia_attack_sensitivity_nb03_by_seed.csv",
+      "bytes": 14977
+    },
+    {
+      "path": "results/table_mia_attack_sensitivity_nb03_summary.csv",
+      "bytes": 4664
+    },
+    {
+      "path": "results/table_mia_threshold_sensitivity_nb03_by_seed.csv",
+      "bytes": 7862
+    },
+    {
+      "path": "results/table_mia_threshold_sensitivity_nb03_summary.csv",
+      "bytes": 2449
+    },
+    {
+      "path": "results/table_nb02_baseline_by_seed.csv",
+      "bytes": 650
+    },
+    {
+      "path": "results/table_nb02_baseline_mean_sd.csv",
+      "bytes": 492
+    },
+    {
+      "path": "results/table_nb03_unlearning_by_seed.csv",
+      "bytes": 15093
+    },
+    {
+      "path": "results/table_nb03_unlearning_test_mean_sd.csv",
+      "bytes": 1847
+    },
+    {
+      "path": "results/table_nb04_rdsi_rare_macro.csv",
+      "bytes": 20158
+    },
+    {
+      "path": "results/table_nb05_candidate_operating_points.csv",
+      "bytes": 3077
+    },
+    {
+      "path": "results/table_nb05_mia_unlearning_by_seed.csv",
+      "bytes": 2993
+    },
+    {
+      "path": "results/table_nb05_mia_unlearning_mean_sd.csv",
+      "bytes": 2883
+    },
+    {
+      "path": "results/table_nb05_mitigation_by_seed.csv",
+      "bytes": 28527
+    },
+    {
+      "path": "results/table_nb05_mitigation_mean_sd.csv",
+      "bytes": 27809
+    },
+    {
+      "path": "results/table_nb05_mitigation_mia_by_seed.csv",
+      "bytes": 2359
+    },
+    {
+      "path": "results/table_nb05_mitigation_mia_mean_sd.csv",
+      "bytes": 2176
+    },
+    {
+      "path": "results/table_nb06_chestxray14_metrics.csv",
+      "bytes": 32895
+    },
+    {
+      "path": "results/table_nb06_chestxray14_rdsi.csv",
+      "bytes": 1048
+    },
+    {
+      "path": "results/table_nb07_cxrlt_metrics.csv",
+      "bytes": 58574
+    },
+    {
+      "path": "results/table_nb07_cxrlt_rdsi.csv",
+      "bytes": 1056
+    },
+    {
+      "path": "results/table_nb09_distance_to_oracle_summary_clean.csv",
+      "bytes": 2658
+    },
+    {
+      "path": "results/table_nb09_oracle_per_class_test_summary_clean.csv",
+      "bytes": 660
+    },
+    {
+      "path": "results/table_nb09_oracle_rare_test_by_seed.csv",
+      "bytes": 238
+    },
+    {
+      "path": "results/table_nb09_oracle_rare_test_summary_clean.csv",
+      "bytes": 165
+    },
+    {
+      "path": "results/table_nb09_oracle_split_metrics_summary_clean.csv",
+      "bytes": 793
+    },
+    {
+      "path": "results/table_nb09_test_distance_to_oracle_manuscript_table.csv",
+      "bytes": 904
+    },
+    {
+      "path": "results/table_nb09_training_history_summary_clean.csv",
+      "bytes": 272
+    },
+    {
+      "path": "results/table_nb10_by_seed_clean.csv",
+      "bytes": 2760
+    },
+    {
+      "path": "results/table_nb10_forget_scenario_summary_clean.csv",
+      "bytes": 1247
+    },
+    {
+      "path": "results/table_nb10_manuscript_compact_table.csv",
+      "bytes": 1397
+    },
+    {
+      "path": "results/table_nb11_anchor_ablation_by_seed_with_mia_clean.csv",
+      "bytes": 2121
+    },
+    {
+      "path": "results/table_nb11_anchor_ablation_manuscript_compact_table.csv",
+      "bytes": 1263
+    },
+    {
+      "path": "results/table_nb11_anchor_ablation_summary_clean.csv",
+      "bytes": 1286
+    },
+    {
+      "path": "results/unlearning_config.json",
+      "bytes": 697
+    }
+  ]
+}

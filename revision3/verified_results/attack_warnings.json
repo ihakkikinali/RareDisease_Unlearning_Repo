@@ -1,0 +1,1277 @@
+[
+  {
+    "seed": 7,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 7,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 42,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "0_baseline",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "1_retain_finetune",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "2_gradient_ascent",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "3_neggrad",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "4_salun_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "5_sisa_proxy",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_oracle",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "forget_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "replay_only_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam1_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p03",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam5_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "anchor_lam10_b0p05",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "retain_retrain_rarece_025",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_full_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_anchor_retain_encoder",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  },
+  {
+    "seed": 123,
+    "method": "control_replay_no_anchor",
+    "message": "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0."
+  }
+]

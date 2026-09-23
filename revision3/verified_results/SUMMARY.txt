@@ -1,0 +1,22 @@
+IKI HEDEFLI KONTROL CALISMASI TAMAMLANDI
+
+                               macro_f1           rare_macro_f1          
+                                   mean       std          mean       std
+method                                                                   
+0_baseline                     0.684600  0.020171      0.631535  0.039486
+1_retain_finetune              0.691597  0.009846      0.654772  0.026809
+2_gradient_ascent              0.675155  0.017060      0.572747  0.042517
+3_neggrad                      0.511219  0.026201      0.084688  0.085374
+4_salun_proxy                  0.682960  0.022634      0.617216  0.027436
+5_sisa_proxy                   0.597424  0.046979      0.442379  0.058349
+anchor_lam10_b0p05             0.669694  0.018708      0.608179  0.027907
+anchor_lam1_b0p03              0.660314  0.013014      0.581991  0.024740
+anchor_lam5_b0p03              0.665066  0.027255      0.600353  0.053170
+anchor_lam5_b0p05              0.674589  0.020051      0.624243  0.037841
+control_anchor_full_encoder    0.670400  0.020486      0.608079  0.040112
+control_anchor_retain_encoder  0.661560  0.019997      0.592042  0.033338
+control_replay_no_anchor       0.657091  0.013877      0.572435  0.021987
+forget_only_b0p03              0.604499  0.058250      0.339119  0.192933
+replay_only_b0p03              0.674004  0.016296      0.608610  0.019403
+retain_retrain_oracle          0.624944  0.023754      0.520184  0.042424
+retain_retrain_rarece_025      0.607249  0.017743      0.459680  0.029241

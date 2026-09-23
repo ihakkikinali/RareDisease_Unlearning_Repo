@@ -1,0 +1,31 @@
+seed,algorithm,prob_l2,sym_kl,pred_agreement,prob_l2_to_baseline,baseline_distance_status
+42,0_baseline,0.1592875736968933,0.4873666570651812,0.8351539225422046,0.0,identity
+42,1_retain_finetune,0.1691171348193585,0.5646177933613243,0.8272095332671301,,not available in archived outputs
+42,2_gradient_ascent,0.1611833747490346,0.5027410758867238,0.8331678252234359,,not available in archived outputs
+42,3_neggrad,0.1910652477646131,1.1948824866536043,0.8028798411122146,,not available in archived outputs
+42,4_salun_proxy,0.1640946075119354,0.5133195924935027,0.8282025819265144,,not available in archived outputs
+42,5_sisa_proxy,0.1803071478987222,0.6640747143502157,0.7969215491559086,,not available in archived outputs
+7,0_baseline,0.162132179427507,0.4930166993126976,0.8272095332671301,0.0,identity
+7,1_retain_finetune,0.149234800151242,0.4252258247068003,0.8535253227408143,,not available in archived outputs
+7,2_gradient_ascent,0.1506113385754681,0.4173716350181967,0.8440913604766633,,not available in archived outputs
+7,3_neggrad,0.2324386455442338,1.949951978777349,0.7909632571996028,,not available in archived outputs
+7,4_salun_proxy,0.1500741068825261,0.4175132220960759,0.8515392254220456,,not available in archived outputs
+7,5_sisa_proxy,0.1682409407235549,0.6327985653648429,0.8381330685203575,,not available in archived outputs
+123,0_baseline,0.1614781608861697,0.5242275607647187,0.8406156901688183,0.0,identity
+123,1_retain_finetune,0.1673266518161545,0.5651940738055861,0.8331678252234359,,not available in archived outputs
+123,2_gradient_ascent,0.1656142616991024,0.54892477620852,0.8326713008937437,,not available in archived outputs
+123,3_neggrad,0.1904350889996574,1.338306395023244,0.8192651439920556,,not available in archived outputs
+123,4_salun_proxy,0.1643696184837879,0.5356938552379737,0.8336643495531281,,not available in archived outputs
+123,5_sisa_proxy,0.2042316603916324,1.0331147281283732,0.7671300893743793,,not available in archived outputs
+42,replay_only_b0p03,0.23224886,0.47411084,0.8262164846077458,,not available in archived outputs
+42,anchor_lam5_b0p03,0.2341652,0.49053273,0.8272095332671301,,not available in archived outputs
+42,anchor_lam5_b0p05,0.23891388,0.5001142,0.8232373386295928,,not available in archived outputs
+7,replay_only_b0p03,0.2427404,0.5181575,0.8376365441906654,,not available in archived outputs
+7,anchor_lam5_b0p03,0.25101835,0.5043087,0.8227408142999006,,not available in archived outputs
+7,anchor_lam5_b0p05,0.24421127,0.4766091,0.8306852035749752,,not available in archived outputs
+123,replay_only_b0p03,0.2425716,0.55461526,0.8291956305858987,,not available in archived outputs
+123,anchor_lam5_b0p03,0.24435352,0.5258217,0.8291956305858987,,not available in archived outputs
+123,anchor_lam5_b0p05,0.25343657,0.5656604,0.8187686196623635,,not available in archived outputs
+42,retain_retrain,0.0,0.0,1.0,0.1592875736968933,symmetry of archived baseline-reference L2
+7,retain_retrain,0.0,0.0,1.0,0.162132179427507,symmetry of archived baseline-reference L2
+123,retain_retrain,0.0,0.0,1.0,0.1614781608861697,symmetry of archived baseline-reference L2

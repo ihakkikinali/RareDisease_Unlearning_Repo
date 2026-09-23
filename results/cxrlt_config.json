@@ -1,0 +1,46 @@
+{
+  "labels": [
+    "Atelectasis",
+    "Calcification of the Aorta",
+    "Cardiomegaly",
+    "Consolidation",
+    "Edema",
+    "Emphysema",
+    "Enlarged Cardiomediastinum",
+    "Fibrosis",
+    "Fracture",
+    "Hernia",
+    "Infiltration",
+    "Lung Lesion",
+    "Lung Opacity",
+    "Mass",
+    "No Finding",
+    "Nodule",
+    "Pleural Effusion",
+    "Pleural Other",
+    "Pleural Thickening",
+    "Pneumomediastinum",
+    "Pneumonia",
+    "Pneumoperitoneum",
+    "Pneumothorax",
+    "Subcutaneous Emphysema",
+    "Support Devices",
+    "Tortuous Aorta"
+  ],
+  "rare_labels": [
+    "Hernia",
+    "Fibrosis"
+  ],
+  "label_csv": "/kaggle/input/datasets/ihknet/cxrlt-subset-dataset/cxrlt_subset_dataset/cxrlt_subset_manifest.csv",
+  "image_root": "/kaggle/input/datasets/ihknet/cxrlt-subset-dataset/cxrlt_subset_dataset/images",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "split_seed": 42,
+  "baseline_epochs": 3,
+  "unlearn_epochs": 2,
+  "nb06_output_for_later_nb08": "/kaggle/input/datasets/ihknet/p1-nb06-output",
+  "note": "Lite output: no model checkpoint .pt files are included. NB06 output is not used by NB07. v7 uses the downloaded CXR-LT subset manifest, flat images folder, and corrupt-image upfront filtering."
+}

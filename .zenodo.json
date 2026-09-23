@@ -1,0 +1,23 @@
+{
+  "title": "Rare-Disease Spillover After Medical AI Unlearning: code, manifests and results",
+  "upload_type": "software",
+  "version": "3.0.0",
+  "creators": [
+    {
+      "name": "Kinalioglu, Ismail Hakki",
+      "affiliation": "Department of Actuarial Sciences, Faculty of Science, Selcuk University",
+      "orcid": "0000-0001-7445-3510"
+    }
+  ],
+  "description": "Code, fixed split manifests, compact per-image predictions, bootstrap distributions, training histories and result tables for the rare-disease spillover audit of machine unlearning on HAM10000, with ChestX-ray14 and CXR-LT external validation. Raw images, credentialed CXR-LT/MIMIC-CXR finding labels and trained model weights are not included. Code is MIT-licensed; HAM10000-derived manifests remain under the terms of the HAM10000 dataset (see data/DATA_LICENSES.md).",
+  "license": "MIT",
+  "keywords": [
+    "machine unlearning",
+    "rare diagnosis",
+    "medical imaging",
+    "membership inference",
+    "HAM10000",
+    "CXR-LT"
+  ],
+  "access_right": "open"
+}

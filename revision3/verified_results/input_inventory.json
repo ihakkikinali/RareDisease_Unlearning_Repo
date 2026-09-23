@@ -1,0 +1,119 @@
+[
+  {
+    "role": "nb03",
+    "seed": 7,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/p1-nb03-output/seed7/unlearning_results.pkl",
+    "bytes": 494927496,
+    "sha256": "bbe448bc0d94c9baee3c8ab3d8fb89b1654b92ff621ff921f8151cd6ff7b5e17"
+  },
+  {
+    "role": "nb03",
+    "seed": 42,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/p1-nb03-output/seed42/unlearning_results.pkl",
+    "bytes": 494927478,
+    "sha256": "53b5085a5f87394b021f7f595e886691f8f4da69e92e402ed859a7c38a147989"
+  },
+  {
+    "role": "nb03",
+    "seed": 123,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/p1-nb03-output/seed123/unlearning_results.pkl",
+    "bytes": 494927503,
+    "sha256": "1b18b35a46385653277fe57aa128d27d67b1dc60780b6505ac800b36a34c36a7"
+  },
+  {
+    "role": "nb05",
+    "seed": 7,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb05/seed7/mitigation_anchor_results.pkl",
+    "bytes": 2662162,
+    "sha256": "2fb925a13f1fe06d88adc96fbf6a7664a4ad52129e4dee21f0cb77eb990b1101"
+  },
+  {
+    "role": "nb05",
+    "seed": 42,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb05/seed42/mitigation_anchor_results.pkl",
+    "bytes": 2662159,
+    "sha256": "a1e742391129d8c137a1ca4af3978d1a2d0b9403ca14739e7cd69bd8c3090316"
+  },
+  {
+    "role": "nb05",
+    "seed": 123,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb05/seed123/mitigation_anchor_results.pkl",
+    "bytes": 2662161,
+    "sha256": "6adba360fd066f0b44c01f520d2276fd7dda96e2c51caf2d80cfce180415def3"
+  },
+  {
+    "role": "nb09",
+    "seed": 7,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb09/seed7/retain_retrain_oracle_results.pkl",
+    "bytes": 82484439,
+    "sha256": "6b6b6485ca452453654fd0228962390b8c6c9d0228ac218aec2dfeb6dd87f189"
+  },
+  {
+    "role": "nb09",
+    "seed": 42,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb09/seed42/retain_retrain_oracle_results.pkl",
+    "bytes": 82484439,
+    "sha256": "edc5689749b6363d3abdf0166b7f15ffcd151e7f17412ec34f73c4ba6a020c60"
+  },
+  {
+    "role": "nb09",
+    "seed": 123,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb09/seed123/retain_retrain_oracle_results.pkl",
+    "bytes": 82484439,
+    "sha256": "b1201f4050a2cd6f113e4b9f4da71f368e1887c8caf9bf86053b88404bd96f6d"
+  },
+  {
+    "role": "nb02_baseline",
+    "seed": 7,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output/outputs_seed_7/resnet50_best.pt",
+    "sha256": "d32f4743607510fcbfde558aa8dee427c47c97e6629f0fc85ba319bd7d4f6a2a"
+  },
+  {
+    "role": "nb02_baseline",
+    "seed": 42,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output/outputs_seed_42/resnet50_best.pt",
+    "sha256": "01be556807dd290a77112df088d5ba6e99fb909d68383f4377a2bd03dd287c30"
+  },
+  {
+    "role": "nb02_baseline",
+    "seed": 123,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output/outputs_seed_123/resnet50_best.pt",
+    "sha256": "5b41ca03e31baaa7f6732c1e6db3e4915e814f5303a666d40ddd918bc67c3c61"
+  },
+  {
+    "role": "nb02_weights",
+    "seed": 7,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output/outputs_seed_7/class_weights.pt",
+    "sha256": "f532e1a6437eda058125f4b4a6cd17cac2e203d29069f8772c3446cf4075d6d2"
+  },
+  {
+    "role": "nb02_weights",
+    "seed": 42,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output/outputs_seed_42/class_weights.pt",
+    "sha256": "f532e1a6437eda058125f4b4a6cd17cac2e203d29069f8772c3446cf4075d6d2"
+  },
+  {
+    "role": "nb02_weights",
+    "seed": 123,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output/outputs_seed_123/class_weights.pt",
+    "sha256": "f532e1a6437eda058125f4b4a6cd17cac2e203d29069f8772c3446cf4075d6d2"
+  },
+  {
+    "role": "nb09_teacher",
+    "seed": 7,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb09/seed7/retain_retrain_oracle.pt",
+    "sha256": "f89aa16630ea35fb89bc9992a063e2cf2ad4e0acfdd8ba29ec7c052f0756bdbb"
+  },
+  {
+    "role": "nb09_teacher",
+    "seed": 42,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb09/seed42/retain_retrain_oracle.pt",
+    "sha256": "44521d8604ae72db9e343432412b3fc64e48d350e974780388845b97936dabdd"
+  },
+  {
+    "role": "nb09_teacher",
+    "seed": 123,
+    "path": "/kaggle/input/datasets/ismailhkinalioglu/raredisease-revizyon2/nb09/seed123/retain_retrain_oracle.pt",
+    "sha256": "304e5c5007b60874e4362eada36428d04f58789c3c06c7d2e5c51d8e9b823f8c"
+  }
+]

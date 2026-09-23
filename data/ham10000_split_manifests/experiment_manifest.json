@@ -1,0 +1,78 @@
+{
+  "study": "Rare-Disease Spillover in Medical Vision Unlearning",
+  "dataset": "HAM10000",
+  "granularity": "lesion-level proxy forgetting, not true patient-level forgetting",
+  "seed": 42,
+  "rare_classes": [
+    "df",
+    "vasc"
+  ],
+  "split": {
+    "train_images": 6380,
+    "val_images": 1621,
+    "test_images": 2014,
+    "train_lesions": 4781,
+    "val_lesions": 1194,
+    "test_lesions": 1495
+  },
+  "forget_scenarios": [
+    {
+      "scenario": "random",
+      "target_forget_lesions": 478,
+      "actual_forget_lesions": 478,
+      "forget_images": 621,
+      "rare_forget_images": 14,
+      "rare_forget_pct": 2.254428341384863,
+      "retain_images": 5759,
+      "retain_lesions": 4303,
+      "retain_df_lesions": 46,
+      "retain_vasc_lesions": 52,
+      "rare_retain_ok": true
+    },
+    {
+      "scenario": "rare_corr",
+      "target_forget_lesions": 478,
+      "actual_forget_lesions": 478,
+      "forget_images": 647,
+      "rare_forget_images": 99,
+      "rare_forget_pct": 15.301391035548686,
+      "retain_images": 5733,
+      "retain_lesions": 4303,
+      "retain_df_lesions": 20,
+      "retain_vasc_lesions": 20,
+      "rare_retain_ok": true
+    },
+    {
+      "scenario": "class_balanced",
+      "target_forget_lesions": 478,
+      "actual_forget_lesions": 210,
+      "forget_images": 314,
+      "rare_forget_images": 86,
+      "rare_forget_pct": 27.388535031847134,
+      "retain_images": 6066,
+      "retain_lesions": 4571,
+      "retain_df_lesions": 20,
+      "retain_vasc_lesions": 28,
+      "rare_retain_ok": true
+    },
+    {
+      "scenario": "source_level",
+      "target_forget_lesions": 478,
+      "actual_forget_lesions": 478,
+      "forget_images": 620,
+      "rare_forget_images": 27,
+      "rare_forget_pct": 4.354838709677419,
+      "retain_images": 5760,
+      "retain_lesions": 4303,
+      "retain_df_lesions": 33,
+      "retain_vasc_lesions": 56,
+      "rare_retain_ok": true
+    }
+  ],
+  "notes": [
+    "Validation split is used for model selection. Test split is held out for final evaluation.",
+    "Forget sets are sampled only from the train split.",
+    "Rare-correlated and class-balanced forget sets preserve minimum retained DF/VASC lesions.",
+    "CXR-LT/MIMIC-CXR true patient-level forgetting should use subject_id in later external validation."
+  ]
+}

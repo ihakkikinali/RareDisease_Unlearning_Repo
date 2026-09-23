@@ -1,0 +1,31 @@
+{
+  "version": "control-training-1.0",
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "batch_size": 32,
+  "num_workers": 2,
+  "fresh_retrain_epochs": 30,
+  "fresh_patience": 7,
+  "fresh_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "mitigation_epochs": 3,
+  "mitigation_lr": 5e-06,
+  "beta": 0.05,
+  "rare_ce_weight": 0.25,
+  "anchor_lambda": 5.0,
+  "rare_batch_size": 32,
+  "fresh_gradient_clip": 5.0,
+  "mitigation_gradient_clip": 2.0,
+  "fresh_initialisation": "ImageNet1K_V2, ResNet50, Dropout(.3)+Linear(2048,7)",
+  "paired_control_forward_schedule": "retain,forget,rare-classification,rare-features for all three arms",
+  "fresh_augmentation": "resize256,crop224,hflip,vflip,colorjitter(.15,.15,.15),ImageNet norm",
+  "mitigation_augmentation": "resize256,crop224,hflip,ImageNet norm",
+  "eval_transform": "resize224,ImageNet norm",
+  "mitigation_selection": "fixed 3 epochs; no test selection",
+  "fresh_selection": "validation macro F1, patience7, maximum30 epochs",
+  "precision": "float32; no AMP",
+  "cudnn_deterministic": true
+}

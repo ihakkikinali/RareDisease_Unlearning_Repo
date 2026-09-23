@@ -1,0 +1,15 @@
+19.7s	33	Shape: (28643, 35)
+19.7s	99	Unique patients: 1919
+19.7s	100	Unique studies : 19131
+19.7s	101	Unique dicom_id: 28643
+20.8s	131	Rows matched to images: 28643 / 28643
+60.1s	143	Valid images  : 28642
+60.1s	144	Corrupt images: 1
+60.1s	149	/kaggle/input/datasets/ihknet/cxrlt-subset-dataset/cxrlt_subset_dataset/images/53cff833-e3c7b07f-f6fb17b9-604ebb94-37a2b4e2.jpg           False missing_or_too_small          0
+60.1s	150	Rows after corrupt-image filter: 28642/28643 dropped=1
+60.6s	151	Validated manifest saved: /kaggle/working/cxrlt_validated_manifest.csv
+60.6s	152	Using labels: 26
+60.6s	153	Rare labels: ['Hernia', 'Fibrosis']
+60.7s	175	{'train': 19734, 'val': 4583, 'test': 4325, 'retain': 17462, 'forget': 2272}
+60.7s	176	Retain rare positives: {'Hernia': 286, 'Fibrosis': 607}
+60.7s	177	Forget rare positives: {'Hernia': 22, 'Fibrosis': 188}

@@ -1,0 +1,13 @@
+seed,method,epochs_run,selected_epoch,selected_validation_macro_f1,selection
+7,retain_retrain_rarece_025,20,13,0.7298096750370131,validation macro-F1
+7,control_anchor_full_encoder,3,3,0.739536690779561,fixed final epoch
+7,control_anchor_retain_encoder,3,3,0.737743636099146,fixed final epoch
+7,control_replay_no_anchor,3,3,0.7409297139089933,fixed final epoch
+42,retain_retrain_rarece_025,13,6,0.690438385290469,validation macro-F1
+42,control_anchor_full_encoder,3,3,0.7611570798921311,fixed final epoch
+42,control_anchor_retain_encoder,3,3,0.7644398791648797,fixed final epoch
+42,control_replay_no_anchor,3,3,0.7657091523795624,fixed final epoch
+123,retain_retrain_rarece_025,30,30,0.736267318970765,validation macro-F1
+123,control_anchor_full_encoder,3,3,0.7685794963266097,fixed final epoch
+123,control_anchor_retain_encoder,3,3,0.7566937663235167,fixed final epoch
+123,control_replay_no_anchor,3,3,0.7693600111576674,fixed final epoch

@@ -1,0 +1,4 @@
+{
+  "note": "NB05 revision run with model/probability snapshots enabled",
+  "snapshot_dir": "/kaggle/working/nb05_revision_snapshots"
+}

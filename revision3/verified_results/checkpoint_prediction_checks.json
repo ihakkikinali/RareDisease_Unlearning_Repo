@@ -1,0 +1,44 @@
+[
+  {
+    "seed": 7,
+    "checkpoint": "NB02 baseline",
+    "validation_max_probability_difference": 0.0,
+    "validation_prediction_agreement": 1.0,
+    "n": 1621
+  },
+  {
+    "seed": 7,
+    "checkpoint": "NB09 retain teacher",
+    "validation_max_probability_difference": 0.0,
+    "validation_prediction_agreement": 1.0,
+    "n": 1621
+  },
+  {
+    "seed": 42,
+    "checkpoint": "NB02 baseline",
+    "validation_max_probability_difference": 0.0,
+    "validation_prediction_agreement": 1.0,
+    "n": 1621
+  },
+  {
+    "seed": 42,
+    "checkpoint": "NB09 retain teacher",
+    "validation_max_probability_difference": 0.0,
+    "validation_prediction_agreement": 1.0,
+    "n": 1621
+  },
+  {
+    "seed": 123,
+    "checkpoint": "NB02 baseline",
+    "validation_max_probability_difference": 0.0,
+    "validation_prediction_agreement": 1.0,
+    "n": 1621
+  },
+  {
+    "seed": 123,
+    "checkpoint": "NB09 retain teacher",
+    "validation_max_probability_difference": 0.0,
+    "validation_prediction_agreement": 1.0,
+    "n": 1621
+  }
+]

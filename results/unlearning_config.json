@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "primary_seed": 42,
+  "scenario": "rare_corr",
+  "rare_classes": [
+    "df",
+    "vasc"
+  ],
+  "nb01_dir": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb01-output",
+  "nb02_dir": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb02-output",
+  "ham_base": "/kaggle/input/datasets/kmader/skin-cancer-mnist-ham10000",
+  "batch_size": 32,
+  "epochs": {
+    "retain_finetune": 5,
+    "gradient_ascent": 5,
+    "neggrad": 5,
+    "salun_proxy": 5,
+    "sisa_proxy": 10
+  },
+  "neggrad_alpha": 0.05,
+  "salun_alpha": 0.05,
+  "neggrad_lr": 1e-05,
+  "salun_lr": 1e-05,
+  "grad_clip_norm": 5.0,
+  "salun_top_quantile": 0.8,
+  "salun_max_quantile_samples": 2000000
+}

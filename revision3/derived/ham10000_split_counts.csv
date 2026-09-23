@@ -1,0 +1,6 @@
+split,n_images,n_lesions,n_df,n_vasc
+train,6380,4781,75,81
+val,1621,1194,18,27
+test,2014,1495,22,34
+retain_rare_corr,5733,4303,27,30
+forget_rare_corr,647,478,48,51

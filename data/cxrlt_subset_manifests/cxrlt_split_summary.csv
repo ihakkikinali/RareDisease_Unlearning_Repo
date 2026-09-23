@@ -1,0 +1,8 @@
+partition,images,subjects,hernia_positive,fibrosis_positive
+selected,28643,1919,404,1158
+analysis,28642,1919,403,1158
+train,19734,1343,308,795
+validation,4583,288,53,172
+test,4325,288,42,191
+retain,17462,1209,286,607
+forget,2272,134,22,188

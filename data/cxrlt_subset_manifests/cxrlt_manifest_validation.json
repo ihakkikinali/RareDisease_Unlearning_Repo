@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "source_manifest_sha256": "7ca93cb383403e3046671e7f7c71d378900657e1a7f237896c4e7a5d50fb5852",
+  "split_seed": 42,
+  "split_rule": "GroupShuffleSplit: 30% holdout, then 50/50 validation/test",
+  "excluded_dicom_id": "53cff833-e3c7b07f-f6fb17b9-604ebb94-37a2b4e2",
+  "counts": [
+    {
+      "partition": "selected",
+      "images": 28643,
+      "subjects": 1919,
+      "hernia_positive": 404,
+      "fibrosis_positive": 1158
+    },
+    {
+      "partition": "analysis",
+      "images": 28642,
+      "subjects": 1919,
+      "hernia_positive": 403,
+      "fibrosis_positive": 1158
+    },
+    {
+      "partition": "train",
+      "images": 19734,
+      "subjects": 1343,
+      "hernia_positive": 308,
+      "fibrosis_positive": 795
+    },
+    {
+      "partition": "validation",
+      "images": 4583,
+      "subjects": 288,
+      "hernia_positive": 53,
+      "fibrosis_positive": 172
+    },
+    {
+      "partition": "test",
+      "images": 4325,
+      "subjects": 288,
+      "hernia_positive": 42,
+      "fibrosis_positive": 191
+    },
+    {
+      "partition": "retain",
+      "images": 17462,
+      "subjects": 1209,
+      "hernia_positive": 286,
+      "fibrosis_positive": 607
+    },
+    {
+      "partition": "forget",
+      "images": 2272,
+      "subjects": 134,
+      "hernia_positive": 22,
+      "fibrosis_positive": 188
+    }
+  ],
+  "pairwise_overlap": [
+    {
+      "partition_a": "train",
+      "partition_b": "validation",
+      "shared_subjects": 0,
+      "shared_images": 0
+    },
+    {
+      "partition_a": "train",
+      "partition_b": "test",
+      "shared_subjects": 0,
+      "shared_images": 0
+    },
+    {
+      "partition_a": "validation",
+      "partition_b": "test",
+      "shared_subjects": 0,
+      "shared_images": 0
+    },
+    {
+      "partition_a": "retain",
+      "partition_b": "forget",
+      "shared_subjects": 0,
+      "shared_images": 0
+    }
+  ],
+  "retain_forget_union_equals_train": true,
+  "reconstruction": "revision3/rebuild_cxrlt_manifests.py (executed NB07 v7 grouping/RNG rules; forget selection requires the user's own labels)",
+  "new_model_training": false
+}

@@ -1,0 +1,5 @@
+scenario,target_forget_lesions,actual_forget_lesions,forget_images,rare_forget_images,rare_forget_pct,retain_images,retain_lesions,retain_df_lesions,retain_vasc_lesions,rare_retain_ok
+random,478,478,621,14,2.254428341384863,5759,4303,46,52,True
+rare_corr,478,478,647,99,15.301391035548686,5733,4303,20,20,True
+class_balanced,478,210,314,86,27.388535031847134,6066,4571,20,28,True
+source_level,478,478,620,27,4.354838709677419,5760,4303,33,56,True

@@ -1,0 +1,2 @@
+dicom_id,subject_id,study_id,recorded_file_size_bytes,exclusion_reason
+53cff833-e3c7b07f-f6fb17b9-604ebb94-37a2b4e2,13417577,52704840,0,missing_or_too_small

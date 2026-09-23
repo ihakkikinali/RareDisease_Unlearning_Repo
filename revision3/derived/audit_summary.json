@@ -1,0 +1,43 @@
+{
+  "new_model_training": false,
+  "new_model_inference": false,
+  "new_attack_fitting": false,
+  "calculations": "arithmetic, exact seed resampling and metadata audit of existing outputs",
+  "oracle_rdsi": {
+    "algorithm": "retain_retrain",
+    "n_seeds": 3,
+    "bootstrap_unit": "paired training seed",
+    "bootstrap_resamples": 27,
+    "bootstrap_quantile": "inverse empirical CDF",
+    "rdsi_f1_ci_low": 0.005216434314376017,
+    "rdsi_f1_ci_high": 0.09319911578237328,
+    "rdsi_f1_mean": 0.051695328765103334,
+    "rdsi_f1_sd": 0.04420183061882844,
+    "rdsi_rel_f1_mean": 0.1362165204982573,
+    "rdsi_rel_f1_sd": 0.07189353905340795,
+    "rdsi_auprc_mean": 0.0633058509452726,
+    "rdsi_auprc_sd": 0.03559340194415904,
+    "overall_f1_after_mean": 0.6249442482079778,
+    "overall_f1_after_sd": 0.023754147293237382,
+    "rare_f1_after_mean": 0.5201836574783982,
+    "rare_f1_after_sd": 0.04242379858034588
+  },
+  "oracle_forget_accuracy_mean": 0.7660999484801648,
+  "oracle_forget_accuracy_sd": 0.012005337658661536,
+  "oracle_forget_macro_f1_mean": 0.6512765556717477,
+  "oracle_forget_macro_f1_sd": 0.015824802173336754,
+  "oracle_forget_correct_counts": {
+    "7": 502,
+    "42": 487,
+    "123": 498
+  },
+  "selected_snapshot_accuracy_gap_mean": 0.20917053065430188,
+  "unavailable": [
+    "retain-only encoder anchor experiment",
+    "independent retain-only retraining with RareCE weight 0.25",
+    "retain-only forget-set mean confidence and true-class confidence",
+    "retain-only retain-forget attack AUC",
+    "sample-level paired probabilities for missing baseline-distance cells",
+    "joint image/lesion bootstrap for retain-only RDSI"
+  ]
+}

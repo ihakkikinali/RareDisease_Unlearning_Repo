@@ -1,0 +1,19 @@
+seed,config_name,lambda,forget_beta,rare_ce_weight,method,anchor_lambda,independent_retain_only_retraining,reason
+42,forget_only_b0p03,0.0,0.03,0.0,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+42,replay_only_b0p03,0.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+42,anchor_lam1_b0p03,1.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+42,anchor_lam5_b0p03,5.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+42,anchor_lam5_b0p05,5.0,0.05,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+42,anchor_lam10_b0p05,10.0,0.05,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+7,forget_only_b0p03,0.0,0.03,0.0,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+7,replay_only_b0p03,0.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+7,anchor_lam1_b0p03,1.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+7,anchor_lam5_b0p03,5.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+7,anchor_lam5_b0p05,5.0,0.05,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+7,anchor_lam10_b0p05,10.0,0.05,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+123,forget_only_b0p03,0.0,0.03,0.0,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+123,replay_only_b0p03,0.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+123,anchor_lam1_b0p03,1.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+123,anchor_lam5_b0p03,5.0,0.03,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+123,anchor_lam5_b0p05,5.0,0.05,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output
+123,anchor_lam10_b0p05,10.0,0.05,0.25,retain_only_RareCE_control,0.0,False,wrapper calls original mitigation sweep from full-data baseline and relabels output

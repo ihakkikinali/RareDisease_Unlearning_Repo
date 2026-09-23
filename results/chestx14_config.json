@@ -1,0 +1,48 @@
+{
+  "dataset": "ChestX-ray14",
+  "base": "/kaggle/input/datasets/organizations/nih-chest-xrays/data",
+  "metadata": "/kaggle/input/datasets/organizations/nih-chest-xrays/data/Data_Entry_2017.csv",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "completed_result_seeds": [
+    7,
+    42,
+    123
+  ],
+  "external_fast_mode": false,
+  "publication_full_mode": true,
+  "baseline_epochs": 5,
+  "unlearn_epochs": 3,
+  "split_seed": 42,
+  "rare_labels": [
+    "Hernia",
+    "Fibrosis"
+  ],
+  "labels": [
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Infiltration",
+    "Mass",
+    "Nodule",
+    "Pneumonia",
+    "Pneumothorax",
+    "Consolidation",
+    "Edema",
+    "Emphysema",
+    "Fibrosis",
+    "Pleural_Thickening",
+    "Hernia"
+  ],
+  "scenario": "patient-level rare-correlated forget with image-positive rare-retain protection",
+  "resume_part1_dir": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb06-output-part1",
+  "resume_part1_used": true,
+  "completed_seed_sources": {
+    "42": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb06-output-part1/chestx14_seed_42_metrics.csv",
+    "7": "/kaggle/input/datasets/ismailhkinalioglu/p1-nb06-output-part1/chestx14_seed_7_metrics.csv"
+  },
+  "note": "Resume-safe lite output: completed seed CSVs from part1 are reused; missing seeds are rerun from scratch because no model checkpoints are saved."
+}

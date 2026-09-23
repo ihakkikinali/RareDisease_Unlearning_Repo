@@ -1,0 +1,41 @@
+{
+  "methods": {
+    "m00": "0_baseline",
+    "m01": "1_retain_finetune",
+    "m02": "2_gradient_ascent",
+    "m03": "3_neggrad",
+    "m04": "4_salun_proxy",
+    "m05": "5_sisa_proxy",
+    "m06": "retain_retrain_oracle",
+    "m07": "forget_only_b0p03",
+    "m08": "replay_only_b0p03",
+    "m09": "anchor_lam1_b0p03",
+    "m10": "anchor_lam5_b0p03",
+    "m11": "anchor_lam5_b0p05",
+    "m12": "anchor_lam10_b0p05",
+    "m13": "retain_retrain_rarece_025",
+    "m14": "control_anchor_full_encoder",
+    "m15": "control_anchor_retain_encoder",
+    "m16": "control_replay_no_anchor"
+  },
+  "new_methods": [
+    "retain_retrain_rarece_025",
+    "control_anchor_full_encoder",
+    "control_anchor_retain_encoder",
+    "control_replay_no_anchor"
+  ],
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "seeds": [
+    7,
+    42,
+    123
+  ]
+}

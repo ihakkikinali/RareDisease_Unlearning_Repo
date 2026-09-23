@@ -1,0 +1,5 @@
+split_a,split_b,lesion_overlap,image_overlap
+train,val,0,0
+train,test,0,0
+val,test,0,0
+retain_rare_corr,forget_rare_corr,0,0

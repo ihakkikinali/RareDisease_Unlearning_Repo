@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "new_training_runs": 12,
+  "model_seed_snapshots": 51,
+  "scalar_metrics_recomputed": 2652,
+  "maximum_table_difference": 4.440892098500626e-16,
+  "legacy_arrays_identical": 258,
+  "new_prediction_arrays_identical": 96,
+  "checkpoint_validation_checks_exact": 6,
+  "training_selection_checked": true,
+  "training_source_matches_delivered_code": true,
+  "bootstrap_replicates_per_nonexact_scheme": 3000,
+  "all_bootstrap_arrays_reproduced": true,
+  "warning_count": 255,
+  "warning_type": "SciPy display-option deprecation only",
+  "input_fingerprint_matches": true,
+  "run_hash": "6c95e1145e3aa41b524d4e9adb2bcf39247e2e4c12da6d681632dada227b4e86"
+}

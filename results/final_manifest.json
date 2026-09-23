@@ -1,0 +1,57 @@
+{
+  "design": "fixed lesion-level split + multiseed training/unlearning + RDSI + MIA/feature-shift + retain-only retraining reference + four-scenario robustness + anchor ablation + MIA attack sensitivity + external validation",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "kaggle_account_paths": {
+    "nb01": "/kaggle/input/datasets/ihknet/p1-nb01-output",
+    "nb02": "/kaggle/input/datasets/ihknet/p1-nb02-output",
+    "nb03": "/kaggle/input/datasets/ihknet/p1-nb03-output",
+    "nb04": "/kaggle/input/datasets/ihknet/p1-nb04-output",
+    "nb05": "/kaggle/input/datasets/ihknet/p1-nb05-output",
+    "nb06": "/kaggle/input/datasets/ihknet/p1-nb06-output",
+    "nb07": "/kaggle/input/datasets/ihknet/p1-nb07-output"
+  },
+  "mitigation_selection_rule": "candidate if MIA AUC reduction > 0, retain macro-F1 drop <= 0.10, test F1 RDSI <= 0.05, test recall RDSI <= 0.08; forget-set F1 drop is supporting evidence only.",
+  "included_roots": {
+    "nb01": "/kaggle/input/datasets/ihknet/p1-nb01-output",
+    "nb02": "/kaggle/input/datasets/ihknet/p1-nb02-output",
+    "nb03": "/kaggle/input/datasets/ihknet/p1-nb03-output",
+    "nb04": "/kaggle/input/datasets/ihknet/p1-nb04-output",
+    "nb05": "/kaggle/input/datasets/ihknet/p1-nb05-output",
+    "nb06": "/kaggle/input/datasets/ihknet/p1-nb06-output",
+    "nb07": "/kaggle/input/datasets/ihknet/p1-nb07-output"
+  },
+  "generated_files": [
+    "figure_nb03_unlearning_test_macro_f1.png",
+    "figure_nb04_rdsi_test_f1.png",
+    "figure_nb05_mitigation_mia_reduction.png",
+    "figure_nb05_mitigation_rdsi_f1.png",
+    "table_external_validation_status.csv",
+    "table_nb02_baseline_by_seed.csv",
+    "table_nb02_baseline_mean_sd.csv",
+    "table_nb03_unlearning_by_seed.csv",
+    "table_nb03_unlearning_test_mean_sd.csv",
+    "table_nb04_rdsi_rare_macro.csv",
+    "table_nb05_candidate_operating_points.csv",
+    "table_nb05_mia_unlearning_by_seed.csv",
+    "table_nb05_mia_unlearning_mean_sd.csv",
+    "table_nb05_mitigation_by_seed.csv",
+    "table_nb05_mitigation_mean_sd.csv",
+    "table_nb05_mitigation_mia_by_seed.csv",
+    "table_nb05_mitigation_mia_mean_sd.csv",
+    "table_nb06_chestxray14_metrics.csv",
+    "table_nb06_chestxray14_rdsi.csv",
+    "table_nb07_cxrlt_metrics.csv",
+    "table_nb07_cxrlt_rdsi.csv"
+  ],
+  "added_jhir_experiments": {
+    "nb09": "retain-only retraining reference and distance-to-reference analysis",
+    "nb10": "four HAM10000 deletion scenarios",
+    "nb11": "RareCE / Anchor component ablation",
+    "nb12": "membership-inference attack sensitivity"
+  },
+  "public_safety": "No raw images, credentials, passwords, private data, model checkpoints, or pickle files are redistributed."
+}

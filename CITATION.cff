@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this software release."
+title: "Rare-Disease Spillover After Medical AI Unlearning: code, manifests and results"
+type: software
+version: 3.0.0
+license: MIT
+authors:
+  - family-names: Kinalioglu
+    given-names: Ismail Hakki
+    orcid: "https://orcid.org/0000-0001-7445-3510"
+    affiliation: "Department of Actuarial Sciences, Faculty of Science, Selcuk University, Konya, Türkiye"
+keywords:
+  - machine unlearning
+  - rare diagnosis
+  - medical imaging
+  - membership inference
+  - HAM10000
+# After the Zenodo release, add the version DOI and repository URL:
+# doi: 10.5281/zenodo.XXXXXXX
+# repository-code: "https://github.com/<user>/RareDisease_Unlearning_Repo_Final"
+preferred-citation:
+  type: article
+  title: "Rare-Disease Spillover After Medical AI Unlearning: A Safety Audit and Mitigation Framework for Healthcare Model Maintenance"
+  authors:
+    - family-names: Kinalioglu
+      given-names: Ismail Hakki
+      orcid: "https://orcid.org/0000-0001-7445-3510"
+  journal: "International Journal of Data Science and Analytics"
+  status: submitted
